@@ -1,1 +1,1 @@
-[Fertiger PCB](https://phoniebox.amueller.org/wp-content/uploads/sites/2/2020/06/20200613_213946-2048x1536.jpg)
+[PCB for the Phoniebox](https://phoniebox.amueller.org/wp-content/uploads/sites/2/2020/06/20200613_213946-2048x1536.jpg)
